@@ -17,6 +17,11 @@
             "automerge": false
         },
         {
+            "matchManagers": ["github-actions"],
+            "matchUpdateTypes": ["major"],
+            "automerge": true
+        },
+        {
             // upstream engines.node is 22.x - https://github.com/gitroomhq/postiz-app/blob/main/package.json
             "matchPackageNames": ["node"],
             "allowedVersions": "<23"
