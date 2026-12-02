@@ -6,3 +6,6 @@
 
 [1.0.2]
 * Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.26.0
+
+[1.0.3]
+* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.26.1
