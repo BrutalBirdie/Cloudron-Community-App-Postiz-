@@ -12,3 +12,6 @@
 
 [1.0.4]
 * Update cloudron/base Docker tag to v6.0.2
+
+[1.0.5]
+* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.26.2
