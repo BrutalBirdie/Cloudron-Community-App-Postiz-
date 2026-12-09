@@ -5,7 +5,7 @@
   "tagline": "social media scheduling tool",
   "description": "file://DESCRIPTION.md",
   "upstreamVersion": "2.26.2",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "healthCheckPath": "/",
   "icon": "file://logo.png",
   "tags": [

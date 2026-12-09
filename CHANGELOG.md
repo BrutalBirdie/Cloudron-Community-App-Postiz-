@@ -18,3 +18,6 @@
 
 [1.0.6]
 * Update dependency temporalio/cli to v1.10.2
+
+[1.0.7]
+* Update Node.js to v22.24.0
