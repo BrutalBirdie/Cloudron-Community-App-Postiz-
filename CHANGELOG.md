@@ -21,3 +21,6 @@
 
 [1.0.7]
 * Update Node.js to v22.24.0
+
+[1.0.8]
+* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.26.4

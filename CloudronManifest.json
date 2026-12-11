@@ -4,8 +4,8 @@
   "author": "Postiz Authors",
   "tagline": "social media scheduling tool",
   "description": "file://DESCRIPTION.md",
-  "upstreamVersion": "2.26.2",
-  "version": "1.0.7",
+  "upstreamVersion": "2.26.4",
+  "version": "1.0.8",
   "healthCheckPath": "/",
   "icon": "file://logo.png",
   "tags": [
