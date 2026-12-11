@@ -300,6 +300,56 @@
             "creationDate": "Wed, 09 Dec 2026 23:45:58 GMT",
             "ts": "Wed, 09 Dec 2026 23:45:58 GMT",
             "publishState": "published"
+        },
+        "1.0.8": {
+            "manifest": {
+                "id": "io.github.brutalbirdie.postiz",
+                "title": "Postiz",
+                "author": "Postiz Authors",
+                "tagline": "social media scheduling tool",
+                "description": "### About\n\nThe ultimate social media scheduling tool, with a bunch of AI.\n\nPostiz offers everything you need to manage your social media posts,\nbuild an audience, capture leads, and grow your business.\n\n### Features\n\n* Schedule all your social media posts (many AI features)\n* Measure your work with analytics.\n* Collaborate with other team members to exchange or buy posts.\n* Invite your team members to collaborate, comment, and schedule posts.\n\n",
+                "upstreamVersion": "2.26.4",
+                "version": "1.0.8",
+                "healthCheckPath": "/",
+                "icon": "file://logo.png",
+                "tags": [
+                    "social",
+                    "media",
+                    "scheduling"
+                ],
+                "memoryLimit": 3221225472,
+                "httpPort": 5000,
+                "optionalSso": true,
+                "manifestVersion": 2,
+                "minBoxVersion": "10.0.0",
+                "addons": {
+                    "localstorage": {},
+                    "postgresql": {},
+                    "redis": {},
+                    "oidc": {
+                        "loginRedirectUri": "/settings"
+                    },
+                    "sendmail": {
+                        "supportsDisplayName": true
+                    }
+                },
+                "website": "https://postiz.com/",
+                "changelog": "* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.26.4\n",
+                "packageUrl": "https://github.com/BrutalBirdie/Cloudron-Community-App-Postiz-",
+                "packagerName": "BrutalBirdie",
+                "packagerUrl": "https://github.com/BrutalBirdie/Cloudron-Community-App-Postiz-",
+                "postInstallMessage": "Create the admin account on the login page and activate it with the email Postiz sends. After that only Cloudron users can sign up.\n\nSocial media providers need API keys in `/app/data/env`, see the [README](https://github.com/BrutalBirdie/Cloudron-Community-App-Postiz-#social-media-providers).\n",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/BrutalBirdie/Cloudron-Community-App-Postiz-/community/screenshots/main.png",
+                    "https://raw.githubusercontent.com/BrutalBirdie/Cloudron-Community-App-Postiz-/community/screenshots/schedule.png",
+                    "https://raw.githubusercontent.com/BrutalBirdie/Cloudron-Community-App-Postiz-/community/screenshots/analytics.png"
+                ],
+                "iconUrl": "https://raw.githubusercontent.com/BrutalBirdie/Cloudron-Community-App-Postiz-/refs/heads/community/logo.png",
+                "dockerImage": "ghcr.io/brutalbirdie/cloudron-postiz-app:1.0.8"
+            },
+            "creationDate": "Fri, 11 Dec 2026 01:55:00 GMT",
+            "ts": "Fri, 11 Dec 2026 01:55:00 GMT",
+            "publishState": "published"
         }
     }
 }
