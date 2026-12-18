@@ -30,3 +30,6 @@
 
 [1.0.10]
 * Update cloudron/base Docker tag to v6.0.3
+
+[1.0.11]
+* Update dependency temporalio/cli to v1.11.0
