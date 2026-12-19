@@ -33,3 +33,6 @@
 
 [1.0.11]
 * Update dependency temporalio/cli to v1.11.0
+
+[1.0.12]
+* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.30.0
