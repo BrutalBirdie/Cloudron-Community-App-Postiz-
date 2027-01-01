@@ -42,3 +42,6 @@
 
 [1.0.14]
 * Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.31.0
+
+[1.0.15]
+* Update ghcr.io/gitroomhq/postiz-app Docker tag to v2.33.0
